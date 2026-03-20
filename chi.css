@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.headerBar{
+    background-color: #008000;
+   align-items: center;
+   justify-content: space-between;
+   display: flex;
+   padding: 50px;
+   color: #ffffff;
+}
+
+.listBar{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    color: #ffffff;
+}
+
+.mainHeader{
+    font-size: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #ffffff;
+}
+
+.buttonBar{
+    border: none;
+    color: #008000;
+    border-radius: 8px;
+    font-size: larger;
+    font-weight: 900;
+    padding: 10px;
+    background-color: #ffffff;
+}
+
+.body{
+    background-color: #008000;
+    padding: 20px;
+    padding-bottom: 60px;
+}
+
+.headerTwo{
+    font-weight: 900;
+    padding: 20px;
+    font-size: 70px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #ffffff;
+}
+
+.paragraph{
+    font-size: 25px;
+    font-weight: 300;
+    padding: 20px;
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.journey{
+    
+
+    padding: 20px;
+    border: 1px solid #008000;
+    border-radius: 10px;
+    font-size: larger;
+    font-weight: 900;
+    color:#000000 ;
+    background-color:lightgreen ;
+    cursor: pointer;
+
+}
+.explore{
+     padding: 20px;
+    border: 1px solid white;
+    border-radius: 10px;
+    font-size: larger;
+    font-weight: 900;
+    color: #008000 ;
+    background-color:white ;
+}
+
+.journey:hover{
+    padding: 20px;
+    border: 1px solid #008000;
+    border-radius: 10px;
+    font-size: larger;
+    font-weight: 900;
+    color:#000000 ;
+    background-color:white ;
+}
+
+.explore:hover{
+    padding: 20px;
+    border: 1px solid white;
+    border-radius: 10px;
+    font-size: larger;
+    font-weight: 900;
+    color: #ffffff ;
+    background-color:#008000 ;
+
+}
